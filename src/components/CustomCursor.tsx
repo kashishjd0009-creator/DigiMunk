@@ -6,8 +6,8 @@ import gsap from 'gsap'
  * Decorative followers — system cursor stays visible.
  * Ring: `back.out` (overshoot). Dot: longer duration + smooth ease — trails the ring in time, no overshoot.
  */
-const RING_DURATION = 0.65
-const DOT_DURATION = 1.15
+const RING_DURATION = 0.4
+const DOT_DURATION = 0.8
 const RING_EASE = 'back.out'
 const DOT_EASE = 'power3.out'
 

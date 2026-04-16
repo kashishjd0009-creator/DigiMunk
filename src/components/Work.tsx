@@ -1,20 +1,9 @@
-const cases = [
-  {
-    title: 'Fintech onboarding',
-    meta: 'Web · Compliance',
-    pattern: 'M0 0h100v100H0z',
-  },
-  {
-    title: 'Logistics dashboard',
-    meta: 'React · Maps',
-    pattern: 'M10 10h80v80H10z',
-  },
-  {
-    title: 'Health companion app',
-    meta: 'Flutter · HIPAA-aware',
-    pattern: 'M50 10 L90 90 H10 Z',
-  },
-]
+const featuredCase = {
+  title: "Bill's Daddy",
+  meta: 'AI · Expense tracking',
+  desc: 'AI-powered receipt and invoice scanning with expense tracking, bank statement imports, and tax-ready exports.',
+  href: 'https://billsdaddy.com/',
+}
 
 export function Work() {
   return (
@@ -30,28 +19,28 @@ export function Work() {
           Recent engagements
         </h2>
 
-        <ul className="mt-12 grid gap-6 md:grid-cols-3">
-          {cases.map((c) => (
-            <li key={c.title}>
-              <article className="group h-full rounded border border-line bg-canvas p-6 transition-shadow duration-200 hover:shadow-[0_0_0_1px_rgba(42,96,65,0.25)]">
-                <svg
-                  className="h-24 w-full text-accent/40 transition duration-200 group-hover:text-accent/60"
-                  viewBox="0 0 100 100"
-                  preserveAspectRatio="none"
-                  aria-hidden
-                >
-                  <path d={c.pattern} fill="currentColor" opacity="0.35" />
-                </svg>
-                <h3 className="mt-6 font-sans text-lg font-semibold text-ink-primary">
-                  {c.title}
+        <div className="mt-12 max-w-3xl">
+          <a
+            href={featuredCase.href}
+            target="_blank"
+            rel="noreferrer"
+            className="block"
+          >
+            <article className="group overflow-hidden rounded border border-line bg-canvas transition-shadow duration-200 hover:shadow-[0_0_0_1px_rgba(42,96,65,0.25)]">
+              <div className="p-6">
+                <h3 className="font-mono text-2xl font-semibold text-ink-primary">
+                  {featuredCase.title}
                 </h3>
                 <p className="mt-2 font-mono text-xs text-ink-secondary">
-                  {c.meta}
+                  {featuredCase.meta}
                 </p>
-              </article>
-            </li>
-          ))}
-        </ul>
+                <p className="mt-3 text-sm leading-relaxed text-ink-secondary">
+                  {featuredCase.desc}
+                </p>
+              </div>
+            </article>
+          </a>
+        </div>
       </div>
     </section>
   )
